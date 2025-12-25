@@ -1,0 +1,98 @@
+{
+  "resume_data": {
+    "contact": {
+      "name": "Akshat Bhatt",
+      "email": "akshat@example.com",
+      "phone": "+1-555-123-4567",
+      "location": "Toronto, Canada"
+    },
+    "summary": {
+      "estimated_experience_years": 2.0,
+      "canadian_experience_years": 0.58,
+      "us_experience_years": 1.42,
+      "education_level": "Masters",
+      "current_country": "United States"
+    },
+    "experience": [
+      {
+        "title": "Senior Machine Learning Engineer",
+        "company": "Fullscript",
+        "location": "Toronto, Canada",
+        "country": "Canada",
+        "start_date": "2023-05-25",
+        "end_date": "Present",
+        "duration_years": 0.58
+      },
+      {
+        "title": "Software Engineer",
+        "company": "Google",
+        "location": "Mountain View, CA",
+        "country": "United States",
+        "start_date": "2021-01-25",
+        "end_date": "2023-04-25",
+        "duration_years": 0.92
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master of Science in Computer Science",
+        "institution": "University of Toronto",
+        "year": "2021"
+      }
+    ],
+    "skills": {
+      "programming_languages": ["Python", "Java", "JavaScript"],
+      "frameworks_libraries": ["TensorFlow", "React", "Django"],
+      "databases": ["PostgreSQL", "MongoDB"],
+      "cloud_platforms": ["AWS", "Azure", "GCP"],
+      "devops_tools": ["Docker", "Kubernetes", "Git"]
+    },
+    "certifications": ["AWS Certified Solutions Architect"],
+    "country_specific_experience": {
+      "Canada": 0.58,
+      "United States": 1.42
+    },
+    "total_experience_years": 2.0,
+    "primary_field": "Technology"
+  },
+  "additional_info": {
+    "personal_info": {
+      "age": 28,
+      "current_citizenship": "India",
+      "current_residence_country": "Canada",
+      "marital_status": "Single"
+    },
+    "language_proficiency": {
+      "english_test_type": "IELTS",
+      "english_listening": 8.5,
+      "english_reading": 8.0,
+      "english_writing": 7.5,
+      "english_speaking": 8.0,
+      "french_test_type": "None",
+      "french_listening": 0,
+      "french_reading": 0,
+      "french_writing": 0,
+      "french_speaking": 0
+    },
+    "financial_info": {
+      "available_funds_usd": 25000,
+      "annual_income_usd": 120000,
+      "has_job_offer": false,
+      "job_offer_country": null,
+      "job_offer_salary_usd": null
+    },
+    "legal_info": {
+      "has_criminal_record": false,
+      "has_medical_issues": false,
+      "has_previous_visa_refusal": false,
+      "military_service_completed": false
+    },
+    "preferences": {
+      "preferred_countries": ["Canada", "Australia", "United Kingdom"],
+      "willing_to_relocate": true,
+      "family_considerations": false,
+      "timeline_months": 12,
+      "priority_factors": ["career_opportunities", "quality_of_life"]
+    }
+  }
+}

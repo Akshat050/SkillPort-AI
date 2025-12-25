@@ -1,0 +1,57 @@
+# Backend Framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic>=2.8.0,<2.10.0  # Using older version for Python 3.14 compatibility
+pydantic-settings==2.7.1
+
+# AI/ML Libraries
+openai==1.59.7
+langchain==0.3.14
+langchain-openai==0.2.14
+anthropic==0.42.0
+google-generativeai>=0.8.0
+pypdf2==3.0.1
+python-docx==1.1.2
+python-multipart==0.0.20
+
+# Resume Parsing
+pdfplumber==0.11.4
+spacy>=3.7.0,<3.9.0
+pytesseract>=0.3.10
+
+# Database
+sqlalchemy==2.0.36
+alembic==1.14.0
+psycopg2-binary==2.9.10
+
+# Vector Database
+# chromadb==0.5.23  # Not compatible with Python 3.14 yet
+faiss-cpu>=1.12.0
+sentence-transformers>=2.2.0  # For embeddings
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.1
+
+# Data Processing
+pandas>=2.2.0
+numpy>=1.22.4,<2  # LangChain requires numpy<2 for Python 3.11
+scikit-learn>=1.5.0
+
+# API & Networking
+httpx==0.28.1
+requests==2.32.3
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0
+
+# Development Tools
+black==24.10.0
+flake8==7.1.1
+mypy==1.14.1
+
+# CORS
+fastapi-cors==0.0.6

@@ -1,0 +1,85 @@
+Akshat Bhatt
+Burnaby, BC, Canada | akshatbhatt30@gmail.com | (604) 825-0125 | www.linkedin.com/in/akshat-bhatt
+
+SUMMARY
+Machine Learning Engineer with 2+ years of hands-on experience designing and deploying LLM-powered
+systems, including conversational agents, summarization tools, and multimodal AI pipelines. Strong focus on
+production readiness, backend integration in Python, prompt engineering, and system reliability. Experienced in
+building AI features with evaluation checks, versioning, and iterative improvement, while collaborating with
+cross-functional and non-technical stakeholders. Passionate about building safe, high-impact AI systems for
+real-world decision support.
+
+CORE SKILLS
+Machine Learning & LLMs
+• Large Language Models (LLMs), Prompt Engineering, Tool Calling
+• Agentic Systems, LangChain, LangGraph
+• Multimodal AI (Text, Image, Audio)
+• Model Evaluation, Prompt Versioning, Output Validation
+
+Backend & Data
+• Python, SQL
+• FastAPI, RESTful Services
+• Feature Engineering, Data Pipelines
+
+MLOps & Production
+• CI/CD for ML & LLM Systems
+• Model & Prompt Version Control
+• Monitoring, Testing, Iterative Improvement
+• Docker, Cloud Platforms (GCP, AWS, Azure)
+
+Collaboration
+• Cross-functional work with Product, Engineering, and Domain SMEs
+• Communicating complex AI concepts to non-technical stakeholders
+
+EXPERIENCE
+Independent Research & Applied AI Engineer
+May 2023 – Present
+• Designed and implemented production-style LLM-powered applications, including conversational
+agents, summarization workflows, and Q&A systems focused on reliability and usability.
+• Built backend AI services in Python integrating LLMs into end-user workflows using structured inputs,
+tool calling, and guarded outputs.
+• Implemented prompt engineering strategies, prompt versioning, and evaluation checks to reduce
+hallucinations and improve response consistency.
+• Developed multimodal AI pipelines combining text, image, and audio signals to enhance contextual
+understanding.
+• Established lightweight evaluation and testing workflows to validate model and prompt changes before
+deployment.
+• Collaborated with non-technical stakeholders and domain experts to refine requirements and align AI
+outputs with real-world constraints.
+• Stayed current with emerging LLM research, agent orchestration patterns, and evaluation
+methodologies, applying improvements to active systems.
+
+Software Developer / Data Engineer
+Ideation Design Studio | Oct 2021 – Nov 2022
+• Built and maintained backend services and data pipelines using Python, focusing on reliability,
+scalability, and clean API design.
+• Implemented structured logging, testing, and version control to support production deployments.
+• Collaborated cross-functionally with designers, product stakeholders, and engineers to deliver
+end-to-end software features.
+
+Software Engineering Intern
+BISAG-N (Government of India) | Jan 2021 – Jun 2021
+• Contributed to backend development and data processing components for government-scale
+applications.
+• Assisted in building and testing APIs and structured data workflows.
+• Gained experience working in regulated environments with an emphasis on accuracy and system
+stability.
+
+AI PROJECTS
+LLM-Powered Conversational Agent Platform
+• Built a conversational AI system using LangChain-style orchestration and tool calling.
+• Implemented prompt optimization, fallback logic, and output validation to improve safety and
+consistency.
+• Designed evaluation workflows to test prompt changes and model behavior prior to release.
+
+Multimodal AI System (Text, Image, Audio)
+• Developed a transformer-based multimodal system to fuse heterogeneous inputs into unified
+predictions.
+• Focused on robustness, modular architecture, and experimentation tracking.
+
+EDUCATION
+Master of Science in Data Analytics (Machine Learning Specialization)
+Northeastern University – Vancouver, BC | 2023 – 2024
+
+Bachelor of Technology in Computer Engineering
+Ganpat University – India | 2017 – 2021

@@ -1,0 +1,30 @@
+John Doe
+Software Engineer
+Email: john.doe@email.com
+Phone: +1-555-123-4567
+
+EXPERIENCE:
+Senior Software Engineer at TechCorp (2020-Present)
+- Developed web applications using Python and React
+- Led a team of 5 developers
+- Implemented CI/CD pipelines
+
+Software Developer at StartupXYZ (2018-2020)
+- Built REST APIs using Django
+- Worked with PostgreSQL databases
+- Collaborated with cross-functional teams
+
+EDUCATION:
+Master of Science in Computer Science
+MIT, 2018
+
+SKILLS:
+- Programming: Python, JavaScript, Java, TypeScript
+- Frameworks: React, Django, Spring Boot, Node.js
+- Databases: PostgreSQL, MongoDB, Redis
+- Cloud: AWS, Azure, GCP
+- DevOps: Docker, Kubernetes, Jenkins, Git
+
+CERTIFICATIONS:
+- AWS Certified Solutions Architect
+- Certified Kubernetes Administrator

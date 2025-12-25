@@ -1,0 +1,23 @@
+John Doe
+Software Engineer
+Email: john.doe@example.com
+Phone: +1-555-123-4567
+
+EXPERIENCE:
+Software Engineer | Google Inc. | Mountain View, CA | Jan 2021 - Present
+- Developed web applications using React and Node.js
+- Led a team of 5 developers
+
+Software Developer | Microsoft | Seattle, WA | Jun 2019 - Dec 2020
+- Built cloud-based solutions using Azure
+- Worked on machine learning projects
+
+EDUCATION:
+Bachelor of Science in Computer Science
+University of California, Berkeley | 2019
+
+SKILLS:
+- Programming: Python, JavaScript, Java, C++
+- Frameworks: React, Node.js, Django
+- Databases: PostgreSQL, MongoDB
+- Cloud: AWS, Azure, GCP
